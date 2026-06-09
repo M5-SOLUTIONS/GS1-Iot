@@ -6,7 +6,7 @@ Projeto desenvolvido para demonstrar uma solução completa de Internet das Cois
 
 ---
 
-## 🎯 Sobre o Projeto
+## Sobre o Projeto
 
 O **M5-Storage** é um protótipo IoT que simula o monitoramento de um sistema de armazenamento (tanque, reservatório ou máquina industrial). Ele coleta dados de sensores, envia telemetria via MQTT para a nuvem e permite o controle remoto de uma válvula de reabastecimento.
 
